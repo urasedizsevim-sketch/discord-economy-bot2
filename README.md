@@ -47,5 +47,5 @@ A reliable and lightweight Discord bot built in Python to convert fiat currencie
 Looking for a custom Discord bot tailored for your server, community, or business?  
 Feel free to reach out for custom development inquiries.
 
-**Discord:** `uras0402_95891`
-**Website:** [urasedizsevim.org](https://urasedizsevim.org)
+- **Discord:** `uras0402_95891`
+- **Website:** [urasedizsevim.org](https://urasedizsevim.org)
